@@ -90,6 +90,6 @@ Built because I wanted them.
 ---
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/YOUR-HANDLE">LinkedIn</a> ·
-  <a href="mailto:YOU@EXAMPLE.COM">Email</a>
+  <a href="https://www.linkedin.com/in/brad-r-59a1767/">LinkedIn</a> ·
+  <a href="mailto:bradsross@icloud.com">Email</a>
 </p>
