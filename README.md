@@ -14,9 +14,9 @@
 
 ---
 
-Most AI demos stop at "it answered". I care about what comes after: which
-step went wrong, whether the eval can be trusted, why the right passage
-never reached the model. Everything here runs on a laptop with local
+Most AI demos stop at "it answered". I care about what comes after: 
+if the eval can be trusted, whether the right passage
+reached the model and which steps can be improved. Everything here runs on a laptop with local
 models, and every prototype ships with evals tied to a business outcome.
 
 ## The toolkit
