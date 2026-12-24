@@ -87,6 +87,7 @@ Built because I wanted them.
 - **[Wind Turbine Monitor](https://github.com/bross1207/wind-turbine-monitor)**: live sensor charts for a simulated wind turbine in egui, with a sample interval you can change while it runs.
 - **[Garmin History Tracker](https://github.com/bross1207/garmin-history-tracker)**: my own health and fitness stats pulled from Garmin into SQLite, on one dashboard.
 - **[Iced Widget Demo](https://github.com/bross1207/Iced-widget-demo)**: Iced Rust UI Framework working widget gallery.
+- **[Iced Markdown Editor](https://github.com/bross1207/markdown-editor)**: Full Markdown editor with syntax highlighting and preview.
 
 ---
 
